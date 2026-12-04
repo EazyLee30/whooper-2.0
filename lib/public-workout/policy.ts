@@ -5,8 +5,6 @@ export const PROFILE = 'eazylee';
 export const ORIGINS = new Set([
   'https://eazylee.si',
   'https://www.eazylee.si',
-  'https://eazylee.xyz',
-  'https://www.eazylee.xyz',
   'https://eazylee30.github.io',
 ]);
 export function allowedOrigin(origin: string | null) {

@@ -13,7 +13,7 @@ test('only workouts starting on the local day count, including unscored workouts
 test('anonymous visitors and allowed origins have strict validation', () => {
   assert.equal(visitorValid('e0c79e05-978e-4dab-a1cf-7a294ddde6f2'),true);
   assert.equal(visitorValid('arbitrary'),false);
-  assert.equal(allowedOrigin('https://eazylee.xyz'),true);
+  assert.equal(allowedOrigin('https://eazylee.xyz'),false);
   assert.equal(allowedOrigin('https://eazylee.si'),true);
   assert.equal(allowedOrigin('https://www.eazylee.si'),true);
   assert.equal(allowedOrigin('https://eazylee.si.evil.test'),false);
