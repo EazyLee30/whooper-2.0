@@ -2,7 +2,13 @@ import { createHmac } from 'node:crypto';
 import { DateTime } from 'luxon';
 
 export const PROFILE = 'eazylee';
-export const ORIGINS = new Set(['https://eazylee.xyz', 'https://www.eazylee.xyz', 'https://eazylee30.github.io']);
+export const ORIGINS = new Set([
+  'https://eazylee.si',
+  'https://www.eazylee.si',
+  'https://eazylee.xyz',
+  'https://www.eazylee.xyz',
+  'https://eazylee30.github.io',
+]);
 export function allowedOrigin(origin: string | null) {
   return !!origin && (ORIGINS.has(origin) || (process.env.NODE_ENV !== 'production' && /^http:\/\/(localhost|127\.0\.0\.1):\d+$/.test(origin)));
 }
